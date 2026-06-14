@@ -1,0 +1,42 @@
+.carousel img{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    padding: 15px;
+}
+h1{
+    font-family: 'Oswald', sans-serif; background-color: rgb(236, 236, 227); color: brown;
+}
+
+h2{
+    font-family: 'Playfair Display', serif;
+}
+
+h3{
+    font-family: 'Montserrat', sans-serif;
+}
+
+p{
+    font-family: 'Roboto', sans-serif;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+
+}
+
+header{
+    animation: fadeIn 4s ease-in-out;
+}
+
+.modal-content {color: blue; border-radius: 15px;}
+
+
+footer {background-color: bisque;}
